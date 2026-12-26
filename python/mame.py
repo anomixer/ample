@@ -4,11 +4,20 @@ import subprocess
 
 def run(*args):
 
-	env = {'DYLD_FALLBACK_FRAMEWORK_PATH': '../embedded'}
+	# env = {'DYLD_FALLBACK_FRAMEWORK_PATH': '../embedded'}
 	path = "../embedded/mame64"
-	path = "../mame/mame-x64"
+	# path = "../mame/mame-x64"
 
-	st = subprocess.run([path, *args], capture_output=True, env=env, text=True, check=True)
+	try:
+		st = subprocess.run([path, *args], capture_output=True, text=True, check=True)
+
+	except Exception as e:
+		print('command:')
+		print(' '.join(e.cmd));
+		print()
+		print('stderr:')
+		print(e.stderr)
+		exit(1)
 
 	#if st.returncode != 0:
 	#	print("mame error: {}".format(m))
