@@ -80,6 +80,7 @@ static NSDictionary *TypeMap = nil;
 +(void)load {
   TypeMap = @{
       @"ramsize": @(kSlotRAM),
+      @"ram": @(kSlotRAM),
       @"smartport": @(kSlotFDC),
       @"bios": @(kSlotBIOS),
   };
@@ -151,29 +152,13 @@ static NSDictionary *TypeMap = nil;
         [option reserialize: dict];
         return;
     }
-    // special case for child options since _name is incorrect.
-    // _name is :rs232.  should be set to -sl3:ssc:rs232 :/
-#if 0
-    if (!_title) {
 
-        BOOL found = NO;
-        unsigned ix = 0;
-        for (SlotOption *option in _options) {
-            NSString *keyPath = [option keyPath];
-            NSString *value = [dict objectForKey: keyPath];
-            if (value && [value isEqualToString: [option value]]) {
-                [self setSelectedIndex: ix];
-                [option reserialize: dict];
-                found = YES;
-                break;
-            }
-            ++ix;
-        }
-        return;
-    }
-#endif
     
     NSString *value = [dict objectForKey: _name];
+
+    // special case for -ramsize / -ram switch in .290
+    if (!value && _type == kSlotRAM) value = [[dict objectForKey: @"-ramsize"] lowercaseString];
+
     if (!value) {
         //[self reset];
         return;
