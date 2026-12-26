@@ -178,6 +178,7 @@ SLOTS = (
 
 SLOT_NAMES = {
 	"ramsize":    "RAM",
+	"ram":        "RAM",
 	"bios":       "ROM",
 	"sl0":        "Slot 0",
 	"sl1":        "Slot 1",

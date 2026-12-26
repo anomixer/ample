@@ -18,7 +18,7 @@
     <array>
       <dict>
         <key>name</key>
-        <string>ramsize</string>
+        <string>ram</string>
         <key>description</key>
         <string>RAM</string>
         <key>options</key>
@@ -141,6 +141,14 @@
             <string>—None—</string>
             <key>default</key>
             <true/>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>adsp2181ekl</string>
+            <key>description</key>
+            <string>Analog Devices ADSP-21xx EZ-KIT</string>
+            <key>devname</key>
+            <string>adsp2181ekl</string>
           </dict>
           <dict>
             <key>value</key>
@@ -336,6 +344,14 @@
             <string>—None—</string>
             <key>default</key>
             <true/>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>adsp2181ekl</string>
+            <key>description</key>
+            <string>Analog Devices ADSP-21xx EZ-KIT</string>
+            <key>devname</key>
+            <string>adsp2181ekl</string>
           </dict>
           <dict>
             <key>value</key>
@@ -693,6 +709,36 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>adsp2181ekl</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>2181ekl_r1</string>
+                <key>description</key>
+                <string>21xx EZ Kit Lite Rev. 1.0</string>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>heath_imaginator_tlb</string>
         <key>slots</key>
         <array>
@@ -816,6 +862,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>

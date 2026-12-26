@@ -20,7 +20,7 @@
     <array>
       <dict>
         <key>name</key>
-        <string>ramsize</string>
+        <string>ram</string>
         <key>description</key>
         <string>RAM</string>
         <key>options</key>
@@ -587,6 +587,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -614,6 +622,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -793,22 +809,6 @@
               </dict>
               <dict>
                 <key>value</key>
-                <string>lp</string>
-                <key>description</key>
-                <string>Atari / CBM Light Pen</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
-                <string>mouse</string>
-                <key>description</key>
-                <string>Atari / CBM Mouse</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
                 <string>trakball</string>
                 <key>description</key>
                 <string>Atari CX22/CX80 Trak-Ball</string>
@@ -828,6 +828,86 @@
                 <string>joybstr</string>
                 <key>description</key>
                 <string>CBS Electronics Booster-Grip Joystick Adaptor</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdgames</string>
+                <key>description</key>
+                <string>CD Games Pack adapter</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1350</string>
+                <key>description</key>
+                <string>Commodore 1350 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1351</string>
+                <key>description</key>
+                <string>Commodore 1351 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>gunstick</string>
+                <key>description</key>
+                <string>Gun Stick</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>inkwell184c</string>
+                <key>description</key>
+                <string>Inkwell 184-C Light Pen</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpl</string>
+                <key>description</key>
+                <string>Light Pen (trigger on left)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpr</string>
+                <key>description</key>
+                <string>Light Pen (trigger on right)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpu</string>
+                <key>description</key>
+                <string>Light Pen (trigger on up)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>magnum</string>
+                <key>description</key>
+                <string>Magnum Light Phaser</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>stacklr</string>
+                <key>description</key>
+                <string>Stack Light Rifle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -880,22 +960,6 @@
               </dict>
               <dict>
                 <key>value</key>
-                <string>lp</string>
-                <key>description</key>
-                <string>Atari / CBM Light Pen</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
-                <string>mouse</string>
-                <key>description</key>
-                <string>Atari / CBM Mouse</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
                 <string>trakball</string>
                 <key>description</key>
                 <string>Atari CX22/CX80 Trak-Ball</string>
@@ -915,6 +979,86 @@
                 <string>joybstr</string>
                 <key>description</key>
                 <string>CBS Electronics Booster-Grip Joystick Adaptor</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdgames</string>
+                <key>description</key>
+                <string>CD Games Pack adapter</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1350</string>
+                <key>description</key>
+                <string>Commodore 1350 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1351</string>
+                <key>description</key>
+                <string>Commodore 1351 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>gunstick</string>
+                <key>description</key>
+                <string>Gun Stick</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>inkwell184c</string>
+                <key>description</key>
+                <string>Inkwell 184-C Light Pen</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpl</string>
+                <key>description</key>
+                <string>Light Pen (trigger on left)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpr</string>
+                <key>description</key>
+                <string>Light Pen (trigger on right)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpu</string>
+                <key>description</key>
+                <string>Light Pen (trigger on up)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>magnum</string>
+                <key>description</key>
+                <string>Magnum Light Phaser</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>stacklr</string>
+                <key>description</key>
+                <string>Stack Light Rifle</string>
                 <key>default</key>
                 <false/>
               </dict>

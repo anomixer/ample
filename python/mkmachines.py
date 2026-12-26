@@ -10,6 +10,13 @@ import xml.etree.ElementTree as ET
 from machines import MACHINES, MACHINES_EXTRA, SLOTS, SLOT_NAMES
 import mame
 
+import sys
+
+
+if sys.version_info.major != 3 or sys.version_info.minor < 11:
+	raise Exception("python 3.11 or better required.");
+
+
 # macintosh errata:
 # maclc has scsi:1 - scsi:7 and lcpds slots, but none are currently configurable.
 # maciifx has scsi:1 - scsi:7 (not configurable)
@@ -531,8 +538,10 @@ def make_devices():
 
 
 
-
-def make_ram(machine):
+#
+# in 290 this was changed to <slot name="ram">...</slot>
+#
+def make_ram_289(machine):
 
 	options = [
 		{
@@ -545,7 +554,11 @@ def make_ram(machine):
 	]
 
 	# special case for laser 3000....
-	if len(options) == 0 and machine.get('name') == 'las3000':
+	# laser 3k uses
+	# RAM(config, "mainram").set_default_size("192K");
+	# so it shows up as <slot name="mainram">...</>
+	# There's only one option so why bother?
+	if len(options) == 0 and machine.get('name') in ('las3000', 'laser3k'):
 		options.append( { "intValue": 192, "description": "192K", "value": "192K", "default": True} )
 
 	if not options: return None
@@ -559,6 +572,48 @@ def make_ram(machine):
 		"options": options
 	}
 
+def ram_to_int(x):
+	# see mame devices/machine/ram.h
+
+
+	m = re.match(r'(\d+)(k|kb|kib|m|mb|mib|g|gb|gib)?', x, re.I)
+	if not m:
+		print("bad ram value:", x)
+		exit(1)
+
+	base = int(m[1])
+	suffix = m[2].lower()
+	if suffix == "": return base
+	if suffix in ("k", "kb", "kib"): return base * 1024
+	if suffix in ("m", "mb", "mib"): return base * 1024 * 1024
+	if suffix in ("g", "gb", "gib"): return base * 1024 * 1024 * 1024
+
+	print("bad ram value:", x)
+	exit(1)
+
+
+def make_ram_290(machine):
+
+	options = [
+		{
+			"intValue": ram_to_int(x.get("name")),
+			"description": x.get("name").upper(),
+			"value": x.get("name").upper(),
+			"default": x.get("default") == "yes"
+		}
+		for x in machine.findall("./slot[@name='ram']/slotoption")
+	]
+
+	if not options: return None
+
+	# sort and add empty starting entry.
+	options.sort(key=lambda x: x["intValue"])
+
+	return {
+		"name": "ram",
+		"description": SLOT_NAMES["ram"],
+		"options": options
+	}
 
 #
 # bios on the system is selected via -bios (name)
@@ -695,6 +750,7 @@ def file_changed(path, data):
 		with open(path, mode='rb') as f:
 			d1 = hashlib.file_digest(f, 'sha256')
 	except Exception as e:
+		print(e)
 		return 'new'
 
 	d2 = hashlib.sha256(bytes(data, 'utf8'))
@@ -805,7 +861,7 @@ for m in machines:
 
 	# ss = {}
 	slots = []
-	x = make_ram(machine)
+	x = make_ram_290(machine)
 	if x: slots.append(x)
 	x = make_bios(machine)
 	if x: slots.append(x)

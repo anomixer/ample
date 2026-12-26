@@ -20,7 +20,7 @@
     <array>
       <dict>
         <key>name</key>
-        <string>ramsize</string>
+        <string>ram</string>
         <key>description</key>
         <string>RAM</string>
         <key>options</key>
@@ -467,6 +467,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>smaster</string>
+            <key>description</key>
+            <string>Covox Sound Master</string>
+            <key>devname</key>
+            <string>a2bus_smaster</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>dx1</string>
             <key>description</key>
             <string>Decillonix DX-1</string>
@@ -592,6 +600,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>printmax</string>
+            <key>description</key>
+            <string>Micromax Printmax Parallel Printer Interface</string>
+            <key>devname</key>
+            <string>printmax</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>sweetalk</string>
             <key>description</key>
             <string>Micromint Sweet Talker Phonetic Speech Synthesizer Interface</string>
@@ -621,6 +637,14 @@
             <string>Mountain Computer Music System (Card 2)</string>
             <key>devname</key>
             <string>a2mcms2</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>clock</string>
+            <key>description</key>
+            <string>Mountain Hardware Apple Clock</string>
+            <key>devname</key>
+            <string>a2clock</string>
           </dict>
           <dict>
             <key>value</key>
@@ -1200,6 +1224,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>smaster</string>
+            <key>description</key>
+            <string>Covox Sound Master</string>
+            <key>devname</key>
+            <string>a2bus_smaster</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>dx1</string>
             <key>description</key>
             <string>Decillonix DX-1</string>
@@ -1325,6 +1357,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>printmax</string>
+            <key>description</key>
+            <string>Micromax Printmax Parallel Printer Interface</string>
+            <key>devname</key>
+            <string>printmax</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>sweetalk</string>
             <key>description</key>
             <string>Micromint Sweet Talker Phonetic Speech Synthesizer Interface</string>
@@ -1354,6 +1394,14 @@
             <string>Mountain Computer Music System (Card 2)</string>
             <key>devname</key>
             <string>a2mcms2</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>clock</string>
+            <key>description</key>
+            <string>Mountain Hardware Apple Clock</string>
+            <key>devname</key>
+            <string>a2clock</string>
           </dict>
           <dict>
             <key>value</key>
@@ -1933,6 +1981,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>smaster</string>
+            <key>description</key>
+            <string>Covox Sound Master</string>
+            <key>devname</key>
+            <string>a2bus_smaster</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>dx1</string>
             <key>description</key>
             <string>Decillonix DX-1</string>
@@ -2058,6 +2114,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>printmax</string>
+            <key>description</key>
+            <string>Micromax Printmax Parallel Printer Interface</string>
+            <key>devname</key>
+            <string>printmax</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>sweetalk</string>
             <key>description</key>
             <string>Micromint Sweet Talker Phonetic Speech Synthesizer Interface</string>
@@ -2087,6 +2151,14 @@
             <string>Mountain Computer Music System (Card 2)</string>
             <key>devname</key>
             <string>a2mcms2</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>clock</string>
+            <key>description</key>
+            <string>Mountain Hardware Apple Clock</string>
+            <key>devname</key>
+            <string>a2clock</string>
           </dict>
           <dict>
             <key>value</key>
@@ -2668,6 +2740,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>smaster</string>
+            <key>description</key>
+            <string>Covox Sound Master</string>
+            <key>devname</key>
+            <string>a2bus_smaster</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>dx1</string>
             <key>description</key>
             <string>Decillonix DX-1</string>
@@ -2793,6 +2873,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>printmax</string>
+            <key>description</key>
+            <string>Micromax Printmax Parallel Printer Interface</string>
+            <key>devname</key>
+            <string>printmax</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>sweetalk</string>
             <key>description</key>
             <string>Micromint Sweet Talker Phonetic Speech Synthesizer Interface</string>
@@ -2822,6 +2910,14 @@
             <string>Mountain Computer Music System (Card 2)</string>
             <key>devname</key>
             <string>a2mcms2</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>clock</string>
+            <key>description</key>
+            <string>Mountain Hardware Apple Clock</string>
+            <key>devname</key>
+            <string>a2clock</string>
           </dict>
           <dict>
             <key>value</key>
@@ -3401,6 +3497,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>smaster</string>
+            <key>description</key>
+            <string>Covox Sound Master</string>
+            <key>devname</key>
+            <string>a2bus_smaster</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>dx1</string>
             <key>description</key>
             <string>Decillonix DX-1</string>
@@ -3526,6 +3630,14 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>printmax</string>
+            <key>description</key>
+            <string>Micromax Printmax Parallel Printer Interface</string>
+            <key>devname</key>
+            <string>printmax</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>sweetalk</string>
             <key>description</key>
             <string>Micromint Sweet Talker Phonetic Speech Synthesizer Interface</string>
@@ -3555,6 +3667,14 @@
             <string>Mountain Computer Music System (Card 2)</string>
             <key>devname</key>
             <string>a2mcms2</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>clock</string>
+            <key>description</key>
+            <string>Mountain Hardware Apple Clock</string>
+            <key>devname</key>
+            <string>a2clock</string>
           </dict>
           <dict>
             <key>value</key>
@@ -3783,11 +3903,27 @@
           </dict>
           <dict>
             <key>value</key>
+            <string>serial</string>
+            <key>description</key>
+            <string>Apple II Game I/O Serial Printer Interface</string>
+            <key>devname</key>
+            <string>a2gameio_serial</string>
+          </dict>
+          <dict>
+            <key>value</key>
             <string>paddles</string>
             <key>description</key>
             <string>Apple II Paddles</string>
             <key>devname</key>
             <string>a2pdls</string>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>organ</string>
+            <key>description</key>
+            <string>Apple Organ</string>
+            <key>devname</key>
+            <string>apple_organ</string>
           </dict>
           <dict>
             <key>value</key>
@@ -3906,6 +4042,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -3933,6 +4077,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -4088,6 +4240,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -4115,6 +4275,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -4270,6 +4438,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -4297,6 +4473,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -4441,6 +4625,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -5100,6 +5292,214 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>a2gameio_serial</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:rs232</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>auto3a</string>
+                <key>description</key>
+                <string>Auto-baud ADM-3A Terminal</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>h19</string>
+                <key>description</key>
+                <string>Heath H19 Terminal (Serial Port)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>ie15</string>
+                <key>description</key>
+                <string>IE15 Terminal</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>scorpion</string>
+                <key>description</key>
+                <string>Micro-Robotics Scorpion Intelligent Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>msystems_mouse</string>
+                <key>description</key>
+                <string>Mouse Systems Non-rotatable Mouse (HLE)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>nss_tvi</string>
+                <key>description</key>
+                <string>Novag Super System TV Interface</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>pty</string>
+                <key>description</key>
+                <string>Pseudo Terminal</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>rs_printer</string>
+                <key>description</key>
+                <string>Radio Shack Serial Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>loopback</string>
+                <key>description</key>
+                <string>RS-232 Loopback</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>dec_loopback</string>
+                <key>description</key>
+                <string>RS-232 Loopback (DEC 12-15336-00)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>null_modem</string>
+                <key>description</key>
+                <string>RS-232 Null Modem</string>
+                <key>default</key>
+                <false/>
+                <key>media</key>
+                <dict>
+                  <key>bitbanger</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>patch</string>
+                <key>description</key>
+                <string>RS-232 Patch Box</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>rs232_sync_io</string>
+                <key>description</key>
+                <string>RS-232 Synchronous I/O</string>
+                <key>default</key>
+                <false/>
+                <key>media</key>
+                <dict>
+                  <key>bitbanger</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>keyboard</string>
+                <key>description</key>
+                <string>Serial Keyboard</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>printer</string>
+                <key>description</key>
+                <string>Serial Printer</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>terminal</string>
+                <key>description</key>
+                <string>Serial Terminal</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>s97801</string>
+                <key>description</key>
+                <string>Siemens 97801 Terminal (RS-232)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>sunkbd</string>
+                <key>description</key>
+                <string>Sun Keyboard Adaptor</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>mockingboard</string>
+                <key>description</key>
+                <string>Sweet Micro Systems Mockingboard D</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>swtpc8212</string>
+                <key>description</key>
+                <string>SWTPC8212 Terminal</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>votraxtnt</string>
+                <key>description</key>
+                <string>Votrax Type 'N Talk (Serial Port)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>a2grappler</string>
         <key>slots</key>
         <array>
@@ -5123,6 +5523,14 @@
                 <string>Centronics Printer</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -5153,6 +5561,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5337,6 +5753,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -5364,6 +5788,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5511,6 +5943,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -5550,6 +5998,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -5571,9 +6027,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5603,6 +6083,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5623,6 +6111,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -5662,6 +6166,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -5683,9 +6195,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5715,6 +6251,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5735,6 +6279,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -5774,6 +6334,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -5795,9 +6363,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5827,6 +6419,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5847,6 +6447,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -5886,6 +6502,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -5907,9 +6531,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5939,6 +6587,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -5959,6 +6615,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -5998,6 +6670,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -6019,9 +6699,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6051,6 +6755,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6071,6 +6783,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -6110,6 +6838,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -6131,9 +6867,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6166,6 +6926,14 @@
                 <key>default</key>
                 <false/>
               </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
             </array>
           </dict>
           <dict>
@@ -6178,6 +6946,22 @@
                 <string></string>
                 <key>description</key>
                 <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6219,6 +7003,14 @@
                   <key>cdrom</key>
                   <integer>1</integer>
                 </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -6243,9 +7035,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6275,6 +7091,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6313,6 +7137,46 @@
                 <string>hp9133</string>
                 <key>description</key>
                 <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6482,6 +7346,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -6509,6 +7381,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6696,6 +7576,88 @@
               </dict>
             </array>
           </dict>
+          <dict>
+            <key>name</key>
+            <string>:ism:0</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>35dd</string>
+                <key>description</key>
+                <string>3.5" DD</string>
+                <key>default</key>
+                <false/>
+                <key>media</key>
+                <dict>
+                  <key>floppy_3_5</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>525dd</string>
+                <key>description</key>
+                <string>5.25" double density floppy drive</string>
+                <key>default</key>
+                <true/>
+                <key>media</key>
+                <dict>
+                  <key>floppy_5_25</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+            </array>
+          </dict>
+          <dict>
+            <key>name</key>
+            <string>:ism:1</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>35dd</string>
+                <key>description</key>
+                <string>3.5" DD</string>
+                <key>default</key>
+                <true/>
+                <key>media</key>
+                <dict>
+                  <key>floppy_3_5</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>525dd</string>
+                <key>description</key>
+                <string>5.25" double density floppy drive</string>
+                <key>default</key>
+                <false/>
+                <key>media</key>
+                <dict>
+                  <key>floppy_5_25</key>
+                  <integer>1</integer>
+                </dict>
+              </dict>
+            </array>
+          </dict>
         </array>
       </dict>
       <dict>
@@ -6726,6 +7688,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -6753,6 +7723,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -6897,6 +7875,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -7136,6 +8122,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7175,6 +8177,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7196,9 +8206,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7228,6 +8262,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7248,6 +8290,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7287,6 +8345,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7308,9 +8374,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7340,6 +8430,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7360,6 +8458,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7399,6 +8513,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7420,9 +8542,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7452,6 +8598,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7472,6 +8626,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7511,6 +8681,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7532,9 +8710,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7564,6 +8766,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7584,6 +8794,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7623,6 +8849,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7644,9 +8878,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7676,6 +8934,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7696,6 +8962,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -7735,6 +9017,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -7756,9 +9046,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7791,6 +9105,14 @@
                 <key>default</key>
                 <false/>
               </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
             </array>
           </dict>
           <dict>
@@ -7803,6 +9125,22 @@
                 <string></string>
                 <key>description</key>
                 <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7844,6 +9182,14 @@
                   <key>cdrom</key>
                   <integer>1</integer>
                 </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -7868,9 +9214,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7900,6 +9270,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -7953,6 +9331,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -8156,6 +9542,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8195,6 +9597,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8216,9 +9626,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8248,6 +9682,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8268,6 +9710,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8307,6 +9765,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8328,9 +9794,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8360,6 +9850,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8380,6 +9878,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8419,6 +9933,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8440,9 +9962,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8472,6 +10018,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8492,6 +10046,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8531,6 +10101,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8552,9 +10130,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8584,6 +10186,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8604,6 +10214,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8643,6 +10269,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8664,9 +10298,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8696,6 +10354,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8716,6 +10382,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8755,6 +10437,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8776,9 +10466,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8808,6 +10522,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8828,6 +10550,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8867,6 +10605,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -8888,9 +10634,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8920,6 +10690,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -8947,6 +10725,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -8986,6 +10780,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9007,9 +10809,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9039,6 +10865,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9059,6 +10893,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9098,6 +10948,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9119,9 +10977,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9151,6 +11033,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9171,6 +11061,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9210,6 +11116,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9231,9 +11145,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9263,6 +11201,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9283,6 +11229,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9322,6 +11284,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9343,9 +11313,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9375,6 +11369,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9395,6 +11397,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9434,6 +11452,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9455,9 +11481,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9487,6 +11537,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9507,6 +11565,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9546,6 +11620,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9567,9 +11649,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9599,6 +11705,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9619,6 +11733,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -9658,6 +11788,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -9679,9 +11817,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9711,6 +11873,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -9914,6 +12084,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -10303,6 +12481,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pl80</string>
                 <key>description</key>
                 <string>COMX PL-80</string>
@@ -10330,6 +12516,14 @@
                 <string>digiblst</string>
                 <key>description</key>
                 <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -11094,22 +13288,6 @@
               </dict>
               <dict>
                 <key>value</key>
-                <string>lp</string>
-                <key>description</key>
-                <string>Atari / CBM Light Pen</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
-                <string>mouse</string>
-                <key>description</key>
-                <string>Atari / CBM Mouse</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
                 <string>trakball</string>
                 <key>description</key>
                 <string>Atari CX22/CX80 Trak-Ball</string>
@@ -11129,6 +13307,86 @@
                 <string>joybstr</string>
                 <key>description</key>
                 <string>CBS Electronics Booster-Grip Joystick Adaptor</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdgames</string>
+                <key>description</key>
+                <string>CD Games Pack adapter</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1350</string>
+                <key>description</key>
+                <string>Commodore 1350 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1351</string>
+                <key>description</key>
+                <string>Commodore 1351 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>gunstick</string>
+                <key>description</key>
+                <string>Gun Stick</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>inkwell184c</string>
+                <key>description</key>
+                <string>Inkwell 184-C Light Pen</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpl</string>
+                <key>description</key>
+                <string>Light Pen (trigger on left)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpr</string>
+                <key>description</key>
+                <string>Light Pen (trigger on right)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpu</string>
+                <key>description</key>
+                <string>Light Pen (trigger on up)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>magnum</string>
+                <key>description</key>
+                <string>Magnum Light Phaser</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>stacklr</string>
+                <key>description</key>
+                <string>Stack Light Rifle</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -11181,22 +13439,6 @@
               </dict>
               <dict>
                 <key>value</key>
-                <string>lp</string>
-                <key>description</key>
-                <string>Atari / CBM Light Pen</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
-                <string>mouse</string>
-                <key>description</key>
-                <string>Atari / CBM Mouse</string>
-                <key>default</key>
-                <false/>
-              </dict>
-              <dict>
-                <key>value</key>
                 <string>trakball</string>
                 <key>description</key>
                 <string>Atari CX22/CX80 Trak-Ball</string>
@@ -11219,6 +13461,116 @@
                 <key>default</key>
                 <false/>
               </dict>
+              <dict>
+                <key>value</key>
+                <string>cdgames</string>
+                <key>description</key>
+                <string>CD Games Pack adapter</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1350</string>
+                <key>description</key>
+                <string>Commodore 1350 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>c1351</string>
+                <key>description</key>
+                <string>Commodore 1351 Mouse</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>gunstick</string>
+                <key>description</key>
+                <string>Gun Stick</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>inkwell184c</string>
+                <key>description</key>
+                <string>Inkwell 184-C Light Pen</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpl</string>
+                <key>description</key>
+                <string>Light Pen (trigger on left)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpr</string>
+                <key>description</key>
+                <string>Light Pen (trigger on right)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lpu</string>
+                <key>description</key>
+                <string>Light Pen (trigger on up)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>magnum</string>
+                <key>description</key>
+                <string>Magnum Light Phaser</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>stacklr</string>
+                <key>description</key>
+                <string>Stack Light Rifle</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>adsp2181ekl</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>2181ekl_r1</string>
+                <key>description</key>
+                <string>21xx EZ Kit Lite Rev. 1.0</string>
+              </dict>
             </array>
           </dict>
         </array>
@@ -11240,6 +13592,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -11475,6 +13835,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -11738,6 +14106,42 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>cdu76s</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>v11c</string>
+                <key>description</key>
+                <string>CDU76S firmware 1.1c</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>v11a</string>
+                <key>description</key>
+                <string>CDU76S firmware 1.1a</string>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>cmsscsi</string>
         <key>slots</key>
         <array>
@@ -11785,6 +14189,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -11824,6 +14244,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -11845,9 +14273,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -11877,6 +14329,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -11897,6 +14357,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -11936,6 +14412,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -11957,9 +14441,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -11989,6 +14497,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12009,6 +14525,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -12048,6 +14580,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -12069,9 +14609,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12101,6 +14665,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12121,6 +14693,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -12160,6 +14748,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -12181,9 +14777,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12213,6 +14833,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12233,6 +14861,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -12272,6 +14916,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -12293,9 +14945,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12325,6 +15001,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12345,6 +15029,22 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>aplcdsc</string>
                 <key>description</key>
                 <string>Apple SCSI CD-ROM</string>
@@ -12384,6 +15084,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>dtc510</string>
                 <key>description</key>
                 <string>Data Technology DTC-510 5.25 Inch Winchester Disk Controller</string>
@@ -12405,9 +15113,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12440,6 +15172,14 @@
                 <key>default</key>
                 <false/>
               </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
             </array>
           </dict>
           <dict>
@@ -12452,6 +15192,22 @@
                 <string></string>
                 <key>description</key>
                 <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>e01_hd</string>
+                <key>description</key>
+                <string>Acorn FileStore SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>acb4070</string>
+                <key>description</key>
+                <string>Adaptec ACB-4070 RLL SCSI Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12493,6 +15249,14 @@
                   <key>cdrom</key>
                   <integer>1</integer>
                 </dict>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>d9060hd</string>
+                <key>description</key>
+                <string>Commodore D9060 SASI Hard Disk</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -12517,9 +15281,33 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>cr504</string>
+                <key>description</key>
+                <string>Matsushita CR-504 (AppleCD 600i)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdr52</string>
+                <key>description</key>
+                <string>NEC CDR-52 CD-R</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>pc98_hd</string>
                 <key>description</key>
                 <string>NEC PC-98 SCSI Hard Disk</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>omti5100</string>
+                <key>description</key>
+                <string>OMTI 5100 Winchester Disk Controller</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12549,6 +15337,14 @@
                 <string>sa1403d</string>
                 <key>description</key>
                 <string>Shugart SA1403D Winchester/Floppy Disk Controller</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>cdu76s</string>
+                <key>description</key>
+                <string>Sony CDU-76S CD-ROM Drive</string>
                 <key>default</key>
                 <false/>
               </dict>
@@ -12693,6 +15489,436 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>hp9133v</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:chain</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9122c</string>
+                <key>description</key>
+                <string>HP9122C Dual High density disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133</string>
+                <key>description</key>
+                <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9895</string>
+                <key>description</key>
+                <string>HP9895 floppy drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>hp9133v004</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:chain</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9122c</string>
+                <key>description</key>
+                <string>HP9122C Dual High density disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133</string>
+                <key>description</key>
+                <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9895</string>
+                <key>description</key>
+                <string>HP9895 floppy drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>hp9133xv</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:chain</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9122c</string>
+                <key>description</key>
+                <string>HP9122C Dual High density disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133</string>
+                <key>description</key>
+                <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9895</string>
+                <key>description</key>
+                <string>HP9895 floppy drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>hp9133xv010</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:chain</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9122c</string>
+                <key>description</key>
+                <string>HP9122C Dual High density disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133</string>
+                <key>description</key>
+                <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9895</string>
+                <key>description</key>
+                <string>HP9895 floppy drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>hp9134xv</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:chain</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9122c</string>
+                <key>description</key>
+                <string>HP9122C Dual High density disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133</string>
+                <key>description</key>
+                <string>HP9133 Floppy/Fixed disk drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v</string>
+                <key>description</key>
+                <string>HP9133V disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133v004</string>
+                <key>description</key>
+                <string>HP9133V option 004 disc drive (4 volumes)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv</string>
+                <key>description</key>
+                <string>HP9133XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9133xv010</string>
+                <key>description</key>
+                <string>HP9133XV option 010 disc drive (10M)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9134xv</string>
+                <key>description</key>
+                <string>HP9134XV disc drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>hp9895</string>
+                <key>description</key>
+                <string>HP9895 floppy drive</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>ibsap2</string>
         <key>slots</key>
         <array>
@@ -12708,6 +15934,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -13077,6 +16311,204 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>printmax</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>:prn</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—None—</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>printer</string>
+                <key>description</key>
+                <string>Centronics Printer</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>mps1250</string>
+                <key>description</key>
+                <string>Commodore MPS-1250 Dot Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>pl80</string>
+                <key>description</key>
+                <string>COMX PL-80</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>covox_stereo</string>
+                <key>description</key>
+                <string>Covox (Stereo-in-1)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>covox</string>
+                <key>description</key>
+                <string>Covox Speech Thing</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>digiblst</string>
+                <key>description</key>
+                <string>Digiblaster (DIY)</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>eeprom_dongle</string>
+                <key>description</key>
+                <string>EEPROM Dongle</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>ap2000</string>
+                <key>description</key>
+                <string>Epson ActionPrinter 2000</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>ex800</string>
+                <key>description</key>
+                <string>Epson EX-800</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>fx80</string>
+                <key>description</key>
+                <string>Epson FX-80</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>jx80</string>
+                <key>description</key>
+                <string>Epson JX-80</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lx800</string>
+                <key>description</key>
+                <string>Epson LX-800</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>lx810l</string>
+                <key>description</key>
+                <string>Epson LX-810L</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>rx80</string>
+                <key>description</key>
+                <string>Epson RX-80</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>pc6022</string>
+                <key>description</key>
+                <string>NEC PC-6022 Color Plotter Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>p72</string>
+                <key>description</key>
+                <string>NEC PinWriter P72</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>neomania</string>
+                <key>description</key>
+                <string>Neo Mania Adapter JAMMA board</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>samdac</string>
+                <key>description</key>
+                <string>SAMDAC</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>nlq401</string>
+                <key>description</key>
+                <string>Schneider NLQ 401 Matrix Printer</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>chessmec</string>
+                <key>description</key>
+                <string>Tasc ChessMachine EC Interface</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>smartboard</string>
+                <key>description</key>
+                <string>Tasc SmartBoard SB30 Interface</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adaptator</string>
+                <key>description</key>
+                <string>The Adaptator 2x DE-9 Multitap</string>
+                <key>default</key>
+                <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>px320a</string>
         <key>slots</key>
         <array>
@@ -13146,6 +16578,14 @@
                 <string>—None—</string>
                 <key>default</key>
                 <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
               </dict>
               <dict>
                 <key>value</key>
@@ -13324,6 +16764,54 @@
                 <string>Votrax Type 'N Talk (Serial Port)</string>
                 <key>default</key>
                 <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>s1410</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104521f</string>
+                <key>description</key>
+                <string>104521F</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104521g</string>
+                <key>description</key>
+                <string>104521G</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104788d</string>
+                <key>description</key>
+                <string>104788D (BASF 6188)</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104788e</string>
+                <key>description</key>
+                <string>104788E (Seagate ST-251)</string>
               </dict>
             </array>
           </dict>

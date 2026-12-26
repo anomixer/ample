@@ -18,7 +18,7 @@
     <array>
       <dict>
         <key>name</key>
-        <string>ramsize</string>
+        <string>ram</string>
         <key>description</key>
         <string>RAM</string>
         <key>options</key>
@@ -128,6 +128,14 @@
             <string>—None—</string>
             <key>default</key>
             <true/>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>adsp2181ekl</string>
+            <key>description</key>
+            <string>Analog Devices ADSP-21xx EZ-KIT</string>
+            <key>devname</key>
+            <string>adsp2181ekl</string>
           </dict>
           <dict>
             <key>value</key>
@@ -323,6 +331,14 @@
             <string>—None—</string>
             <key>default</key>
             <true/>
+          </dict>
+          <dict>
+            <key>value</key>
+            <string>adsp2181ekl</string>
+            <key>description</key>
+            <string>Analog Devices ADSP-21xx EZ-KIT</string>
+            <key>devname</key>
+            <string>adsp2181ekl</string>
           </dict>
           <dict>
             <key>value</key>
@@ -1766,6 +1782,36 @@
       </dict>
       <dict>
         <key>name</key>
+        <string>adsp2181ekl</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>2181ekl_r1</string>
+                <key>description</key>
+                <string>21xx EZ Kit Lite Rev. 1.0</string>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
         <string>cdd2000</string>
         <key>slots</key>
         <array>
@@ -1837,6 +1883,42 @@
                 <string>17w</string>
                 <key>description</key>
                 <string>apl1.7w</string>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>cdu76s</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>v11c</string>
+                <key>description</key>
+                <string>CDU76S firmware 1.1c</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>v11a</string>
+                <key>description</key>
+                <string>CDU76S firmware 1.1a</string>
               </dict>
             </array>
           </dict>
@@ -2377,6 +2459,14 @@
               </dict>
               <dict>
                 <key>value</key>
+                <string>adsp2181ekl</string>
+                <key>description</key>
+                <string>Analog Devices ADSP-21xx EZ-KIT</string>
+                <key>default</key>
+                <false/>
+              </dict>
+              <dict>
+                <key>value</key>
                 <string>auto3a</string>
                 <key>description</key>
                 <string>Auto-baud ADM-3A Terminal</string>
@@ -2552,6 +2642,54 @@
                 <string>Votrax Type 'N Talk (Serial Port)</string>
                 <key>default</key>
                 <false/>
+              </dict>
+            </array>
+          </dict>
+        </array>
+      </dict>
+      <dict>
+        <key>name</key>
+        <string>s1410</string>
+        <key>slots</key>
+        <array>
+          <dict>
+            <key>name</key>
+            <string>bios</string>
+            <key>description</key>
+            <string>ROM</string>
+            <key>options</key>
+            <array>
+              <dict>
+                <key>value</key>
+                <string></string>
+                <key>description</key>
+                <string>—Default—</string>
+                <key>default</key>
+                <true/>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104521f</string>
+                <key>description</key>
+                <string>104521F</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104521g</string>
+                <key>description</key>
+                <string>104521G</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104788d</string>
+                <key>description</key>
+                <string>104788D (BASF 6188)</string>
+              </dict>
+              <dict>
+                <key>value</key>
+                <string>104788e</string>
+                <key>description</key>
+                <string>104788E (Seagate ST-251)</string>
               </dict>
             </array>
           </dict>
