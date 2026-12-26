@@ -25,7 +25,7 @@ ii_clones_children = ["albert",
 	"dodo", "elppa", "hkc8800a", "ivelultr",
 	"maxxi", "microeng", "prav82", "prav8m",
 	"space84", "uniap2en", "uniap2pt"]
-iie_clones_children = ["mprof3", "prav8c", "spectred", "tk3000", "zijini"]
+iie_clones_children = ["mpf3", "prav8c", "spectred", "tk3000", "zijini"]
 cec_children = ["cec2000", "cece", "cecg", "ceci", "cecm"]
 agat_children = ["agat7", "agat9"]
 

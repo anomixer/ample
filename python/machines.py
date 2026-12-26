@@ -17,7 +17,7 @@ MACHINES = (
 	"ace100", "ace500", "ace1000", "ace2200",
 
 	# IIe clones
-	"mprof3", "prav8c", "spectred", "tk3000",
+	"mpf3", "prav8c", "spectred", "tk3000",
 	# II clones
 	"agat7", "agat9", "albert",
 	"am100", "am64", "basis108", "craft2p",
