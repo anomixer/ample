@@ -203,7 +203,7 @@
 		B67878172B01732600CFACF2 /* maxxi.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896E042B016CDF00251FA4 /* maxxi.plist */; };
 		B67878182B01732600CFACF2 /* microeng.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DCB2B016CD100251FA4 /* microeng.plist */; };
 		B67878192B01732600CFACF2 /* models~extra.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DDA2B016CD400251FA4 /* models~extra.plist */; };
-		B678781A2B01732600CFACF2 /* mprof3.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DE42B016CD600251FA4 /* mprof3.plist */; };
+		B678781A2B01732600CFACF2 /* mpf3.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DE42B016CD600251FA4 /* mpf3.plist */; };
 		B678781B2B01732600CFACF2 /* nws3260.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DC82B016CD000251FA4 /* nws3260.plist */; };
 		B678781C2B01732600CFACF2 /* nws3410.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896E202B016CE600251FA4 /* nws3410.plist */; };
 		B678781D2B01732600CFACF2 /* pdp11qb.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DA42B016CC900251FA4 /* pdp11qb.plist */; };
@@ -353,7 +353,7 @@
 		B67878AE2B01732700CFACF2 /* maxxi.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896E042B016CDF00251FA4 /* maxxi.plist */; };
 		B67878AF2B01732700CFACF2 /* microeng.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DCB2B016CD100251FA4 /* microeng.plist */; };
 		B67878B02B01732700CFACF2 /* models~extra.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DDA2B016CD400251FA4 /* models~extra.plist */; };
-		B67878B12B01732700CFACF2 /* mprof3.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DE42B016CD600251FA4 /* mprof3.plist */; };
+		B67878B12B01732700CFACF2 /* mpf3.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DE42B016CD600251FA4 /* mpf3.plist */; };
 		B67878B22B01732700CFACF2 /* nws3260.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DC82B016CD000251FA4 /* nws3260.plist */; };
 		B67878B32B01732700CFACF2 /* nws3410.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896E202B016CE600251FA4 /* nws3410.plist */; };
 		B67878B42B01732700CFACF2 /* pdp11qb.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6896DA42B016CC900251FA4 /* pdp11qb.plist */; };
@@ -954,7 +954,7 @@
 		B6896DE12B016CD600251FA4 /* am100.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = am100.plist; sourceTree = "<group>"; };
 		B6896DE22B016CD600251FA4 /* indy_4610.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = indy_4610.plist; sourceTree = "<group>"; };
 		B6896DE32B016CD600251FA4 /* vt100.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = vt100.plist; sourceTree = "<group>"; };
-		B6896DE42B016CD600251FA4 /* mprof3.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = mprof3.plist; sourceTree = "<group>"; };
+		B6896DE42B016CD600251FA4 /* mpf3.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = mpf3.plist; sourceTree = "<group>"; };
 		B6896DE72B016CD700251FA4 /* las128e2.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = las128e2.plist; sourceTree = "<group>"; };
 		B6896DE92B016CD800251FA4 /* roms.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = roms.plist; sourceTree = "<group>"; };
 		B6896DEA2B016CD800251FA4 /* vt240.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = vt240.plist; sourceTree = "<group>"; };
@@ -1369,7 +1369,7 @@
 				B6896DCB2B016CD100251FA4 /* microeng.plist */,
 				B6EEFAB12B9ABCAE0068B47C /* models.plist */,
 				B6896DDA2B016CD400251FA4 /* models~extra.plist */,
-				B6896DE42B016CD600251FA4 /* mprof3.plist */,
+				B6896DE42B016CD600251FA4 /* mpf3.plist */,
 				B67879002B0195C100CFACF2 /* nws1580.plist */,
 				B6896DC82B016CD000251FA4 /* nws3260.plist */,
 				B6896E202B016CE600251FA4 /* nws3410.plist */,
@@ -2007,7 +2007,7 @@
 				B63480502D2DF25900C7408E /* bbcbp128.plist in Resources */,
 				B63C1F0B25B143C50016A611 /* CheatSheet.xib in Resources */,
 				B61DB2DA2CBD89C4004B9C64 /* c128.plist in Resources */,
-				B67878B12B01732700CFACF2 /* mprof3.plist in Resources */,
+				B67878B12B01732700CFACF2 /* mpf3.plist in Resources */,
 				B67878CC2B01732700CFACF2 /* vt101.plist in Resources */,
 				B67878CE2B01732700CFACF2 /* vt240.plist in Resources */,
 				B67878C12B01732700CFACF2 /* rs3230.plist in Resources */,
@@ -2118,7 +2118,7 @@
 				B6DDECCD2505A86E0093587A /* eject-16x16@2x.png in Resources */,
 				B67878312B01732600CFACF2 /* tk3000.plist in Resources */,
 				B678791C2B0195DB00CFACF2 /* sun4_20.plist in Resources */,
-				B678781A2B01732600CFACF2 /* mprof3.plist in Resources */,
+				B678781A2B01732600CFACF2 /* mpf3.plist in Resources */,
 				B678782F2B01732600CFACF2 /* rtpca25.plist in Resources */,
 				B67878292B01732600CFACF2 /* rs2030.plist in Resources */,
 				B678784D2B01732600CFACF2 /* laser2c.plist in Resources */,
