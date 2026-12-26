@@ -16,27 +16,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>acb2072</string>
-      <key>description</key>
-      <string>ACB-2072 RLL Drive Controller</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_aga</string>
-      <key>description</key>
-      <string>AGA</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_aga_pc200</string>
-      <key>description</key>
-      <string>AGA PC200</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>am100kbd</string>
       <key>description</key>
-      <string>AM 100 Keyboard (MAK-II)</string>
+      <string>AM 100 Keyboard Unit (MAK-II)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -52,33 +34,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>asc88</string>
-      <key>description</key>
-      <string>ASC-88 SCSI Adapter</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>bbc_autoprom</string>
       <key>description</key>
       <string>ATPL AutoPrommer</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>stereo_fx</string>
-      <key>description</key>
-      <string>ATi Stereo F/X Audio Adapter</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>fdc344</string>
-      <key>description</key>
-      <string>Ably-Tech FDC-344</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>side116</string>
-      <key>description</key>
-      <string>Acculogic SIDE-1/16 IDE Disk Controller</string>
     </dict>
     <dict>
       <key>value</key>
@@ -226,6 +184,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>kb305</string>
+      <key>description</key>
+      <string>Adesso KB-305 ADB Keyboard</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>agat840k_hle</string>
       <key>description</key>
       <string>Agat 840K Floppy Card</string>
@@ -268,6 +232,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>adsp2181ekl</string>
+      <key>description</key>
+      <string>Analog Devices ADSP-21xx EZ-KIT</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>apple3</string>
       <key>description</key>
       <string>Apple ///</string>
@@ -286,9 +256,21 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>a9m0487</string>
+      <key>description</key>
+      <string>Apple ADB Keyboard II</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>adbmodem</string>
       <key>description</key>
       <string>Apple ADB Modem</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>a9m0331</string>
+      <key>description</key>
+      <string>Apple ADB Mouse (A9M0331)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -343,6 +325,18 @@
       <string>enetnbtp</string>
       <key>description</key>
       <string>Apple Ethernet NB Twisted-Pair Card</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>a9m0115</string>
+      <key>description</key>
+      <string>Apple Extended Keyboard</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>a9m3501</string>
+      <key>description</key>
+      <string>Apple Extended Keyboard II</string>
     </dict>
     <dict>
       <key>value</key>
@@ -439,6 +433,18 @@
       <string>apple2gs</string>
       <key>description</key>
       <string>Apple IIgs (ROM03)</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>a9m03301</string>
+      <key>description</key>
+      <string>Apple IIgs ADB Keyboard (Revision 1)</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>a9m0330</string>
+      <key>description</key>
+      <string>Apple IIgs ADB Keyboard (Revision 3)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -628,6 +634,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>c128_supercpu</string>
+      <key>description</key>
+      <string>C128 SuperCPU V2 + SuperRAM</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>c64_ar4x</string>
       <key>description</key>
       <string>C64 Action Replay</string>
@@ -652,15 +664,33 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>c64_ide64</string>
+      <key>description</key>
+      <string>C64 IDE64 Cartridge</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>c64_mscr</string>
       <key>description</key>
       <string>C64 Multiscreen Cartridge</string>
     </dict>
     <dict>
       <key>value</key>
+      <string>c64_pdc</string>
+      <key>description</key>
+      <string>C64 ProLogic-DOS Classic Cartridge</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>c64_supercpu</string>
       <key>description</key>
       <string>C64 SuperCPU V2 + SuperRAM</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c64_tibdd001</string>
+      <key>description</key>
+      <string>C64 TIB Disc Drive DD-001 Cartridge</string>
     </dict>
     <dict>
       <key>value</key>
@@ -697,6 +727,12 @@
       <string>cmdhd</string>
       <key>description</key>
       <string>CMD HD</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c64_ramlink</string>
+      <key>description</key>
+      <string>CMD RAMLink</string>
     </dict>
     <dict>
       <key>value</key>
@@ -787,6 +823,12 @@
       <string>cecm</string>
       <key>description</key>
       <string>China Education Computer M</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c1541rp</string>
+      <key>description</key>
+      <string>Chip Level Design RapiDOS Professional</string>
     </dict>
     <dict>
       <key>value</key>
@@ -886,24 +928,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>c1541dd</string>
-      <key>description</key>
-      <string>Commodore 1541 Dolphin-DOS 2.0 Disk Drive</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>c1541pdc</string>
-      <key>description</key>
-      <string>Commodore 1541 ProLogic-DOS Classic Disk Drive</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>c1541pd</string>
-      <key>description</key>
-      <string>Commodore 1541 Professional-DOS V1 Disk Drive</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>c1541ii</string>
       <key>description</key>
       <string>Commodore 1541-II Disk Drive</string>
@@ -952,9 +976,21 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>c3022</string>
+      <key>description</key>
+      <string>Commodore 3022 Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>c3040</string>
       <key>description</key>
       <string>Commodore 3040 Disk Drive</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c4022</string>
+      <key>description</key>
+      <string>Commodore 4022 Printer</string>
     </dict>
     <dict>
       <key>value</key>
@@ -973,6 +1009,24 @@
       <string>c64</string>
       <key>description</key>
       <string>Commodore 64 (NTSC)</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c6400</string>
+      <key>description</key>
+      <string>Commodore 6400 Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c8023p</string>
+      <key>description</key>
+      <string>Commodore 8023P Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c8028</string>
+      <key>description</key>
+      <string>Commodore 8028 Printer</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1012,15 +1066,81 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>dps1101</string>
+      <key>description</key>
+      <string>Commodore DPS 1101 Daisy Wheel Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mcs801</string>
+      <key>description</key>
+      <string>Commodore MCS 801 Color Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mcs810</string>
+      <key>description</key>
+      <string>Commodore MCS 810 Color Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mcs820</string>
+      <key>description</key>
+      <string>Commodore MCS 820 Color Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps1000</string>
+      <key>description</key>
+      <string>Commodore MPS-1000 Dot Matrix Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>mps1200</string>
       <key>description</key>
       <string>Commodore MPS-1200 Dot Matrix Printer</string>
     </dict>
     <dict>
       <key>value</key>
+      <string>mps1224</string>
+      <key>description</key>
+      <string>Commodore MPS-1224 Dot Matrix Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps1230</string>
+      <key>description</key>
+      <string>Commodore MPS-1230 NLQ Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>mps1250</string>
       <key>description</key>
       <string>Commodore MPS-1250 Dot Matrix Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps1270a</string>
+      <key>description</key>
+      <string>Commodore MPS-1270A Inkjet Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps2020</string>
+      <key>description</key>
+      <string>Commodore MPS-2020 Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps801</string>
+      <key>description</key>
+      <string>Commodore MPS-801 Dot Matrix Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mps803</string>
+      <key>description</key>
+      <string>Commodore MPS-803 Dot Matrix Printer</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1090,12 +1210,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>dectalk_isa</string>
-      <key>description</key>
-      <string>DECTalk-PC</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>mcx128</string>
       <key>description</key>
       <string>Darren Atkinson's MCX-128 Cartridge</string>
@@ -1105,6 +1219,12 @@
       <string>c64_z80videopak</string>
       <key>description</key>
       <string>Data20 Z80 Video Pak</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>adbtk3k</string>
+      <key>description</key>
+      <string>Datadesk TK-3000 ADB Keyboard And Trackball</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1156,15 +1276,15 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>ec1841_0002</string>
-      <key>description</key>
-      <string>EC 1841.0002 (CGA)</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>kb_ec1841</string>
       <key>description</key>
       <string>EC-1841 Keyboard</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>eeprom_dongle</string>
+      <key>description</key>
+      <string>EEPROM Dongle</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1189,12 +1309,6 @@
       <string>electron_elksd64</string>
       <key>description</key>
       <string>ElkSD64 Electron SD Interface</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>3xtwin</string>
-      <key>description</key>
-      <string>Emerald Technology 3XTwin Twinax Emulation Card</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1246,9 +1360,15 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>isa_epc_mda</string>
+      <string>c1541dd2</string>
       <key>description</key>
-      <string>Ericsson PC Monochrome HR Graphics Board 1070</string>
+      <string>Evesham Micros Dolphin-DOS V2</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c1571dd3</string>
+      <key>description</key>
+      <string>Evesham Micros Dolphin-DOS V3</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1294,12 +1414,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>isa_hdc</string>
-      <key>description</key>
-      <string>Fixed Disk Controller Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>4dparprn</string>
       <key>description</key>
       <string>Fourth Dimension Parallel Printer Interface</string>
@@ -1327,6 +1441,18 @@
       <string>hp9133</string>
       <key>description</key>
       <string>HP9133 Floppy/Fixed Disk Drive</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>hp9133xv_fdd</string>
+      <key>description</key>
+      <string>HP9133XV Disc Drive (Floppy Board)</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>hp9133xv_hdd</string>
+      <key>description</key>
+      <string>HP9133XV Disc Drive (Winchester Board)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1378,12 +1504,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>isa_hercules</string>
-      <key>description</key>
-      <string>Hercules Graphics Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>hd44780</string>
       <key>description</key>
       <string>Hitachi HD44780 LCD Controller</string>
@@ -1402,45 +1522,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>ega</string>
-      <key>description</key>
-      <string>IBM Enhanced Graphics Adapter</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_ibm_mda</string>
-      <key>description</key>
-      <string>IBM Monochrome Display And Printer Adapter</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>ibm_mfc</string>
-      <key>description</key>
-      <string>IBM PC Music Feature Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>kb_pcxt83</string>
       <key>description</key>
       <string>IBM PC/XT Keyboard</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_ibm_speech</string>
-      <key>description</key>
-      <string>IBM PS/2 Speech Adapter</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_ibm_pgc</string>
-      <key>description</key>
-      <string>IBM Professional Graphics Controller</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>ibm_vga</string>
-      <key>description</key>
-      <string>IBM VGA Graphics Card</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1471,12 +1555,6 @@
       <string>ie15_device</string>
       <key>description</key>
       <string>IE15</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>cga_poisk2</string>
-      <key>description</key>
-      <string>ISA8_CGA_POISK2</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1600,12 +1678,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>cga_mc1502</string>
-      <key>description</key>
-      <string>MC1502 CGA</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>mm5740</string>
       <key>description</key>
       <string>MM5740 Keyboard Encoder</string>
@@ -1620,7 +1692,7 @@
       <key>value</key>
       <string>msdsd2</string>
       <key>description</key>
-      <string>MSD SD-2 Disk Drive</string>
+      <string>MSD SD-2 Dual Disk Drive</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1858,12 +1930,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>fdcmag</string>
-      <key>description</key>
-      <string>Magitronic Multi Floppy Controller Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>bbc_tube_matchbox</string>
       <key>description</key>
       <string>Matchbox Co-Processor</string>
@@ -1873,6 +1939,12 @@
       <string>gpib_mshark</string>
       <key>description</key>
       <string>Mator SHARK</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>cr504</string>
+      <key>description</key>
+      <string>Matsushita CR-504 (AppleCD 600i)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1912,6 +1984,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>printmax</string>
+      <key>description</key>
+      <string>Micromax Printmax Parallel Printer Interface</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>pd3_30hr</string>
       <key>description</key>
       <string>Micron/XCEED Technology Color 30HR</string>
@@ -1921,12 +1999,6 @@
       <string>pd3_mclr</string>
       <key>description</key>
       <string>Micron/XCEED Technology MacroColor 30</string>
-    </dict>
-     <dict>
-      <key>value</key>
-      <string>kb_ms_natural</string>
-      <key>description</key>
-      <string>Microsoft Natural Keyboard</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1966,15 +2038,39 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>mc6847</string>
+      <key>description</key>
+      <string>Motorola MC6847 VDG</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mc6847t1</string>
+      <key>description</key>
+      <string>Motorola MC6847T1 VDG</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>m68705p3</string>
       <key>description</key>
       <string>Motorola MC68705P3</string>
     </dict>
     <dict>
       <key>value</key>
-      <string>isa_pcmidi</string>
+      <string>a2clock</string>
       <key>description</key>
-      <string>Music Quest PC MIDI Card (IHQMQ9)</string>
+      <string>Mountain Hardware Apple Clock</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>mpf3kbd</string>
+      <key>description</key>
+      <string>Multitech MPF-III Keyboard Unit</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>cdr52</string>
+      <key>description</key>
+      <string>NEC CDR-52 CD-R</string>
     </dict>
     <dict>
       <key>value</key>
@@ -1996,12 +2092,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>zxbus_neogs</string>
-      <key>description</key>
-      <string>NeoGS / General Sound</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>ethudock</string>
       <key>description</key>
       <string>Newer Technology Ethernet MicroDock</string>
@@ -2020,9 +2110,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>cga_m24</string>
+      <string>a2romforth</string>
       <key>description</key>
-      <string>Olivetti M24 CGA</string>
+      <string>Offete Enterprises 79-FORTH ROM Card</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2110,12 +2200,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>pd32</string>
-      <key>description</key>
-      <string>PD32 Coprocessor (Rand/Scolaro)</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>bbc_multiform</string>
       <key>description</key>
       <string>PEDL Multiform Z80</string>
@@ -2182,15 +2266,15 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>ps2_keybc</string>
-      <key>description</key>
-      <string>PS/2 Keyboard</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>qsound</string>
       <key>description</key>
       <string>QSound</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c1541pdc</string>
+      <key>description</key>
+      <string>REX Data Technology ProLogic-DOS Classic</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2209,12 +2293,6 @@
       <string>nb_rtpd</string>
       <key>description</key>
       <string>Radius Two Page Display Video Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>rt1000b</string>
-      <key>description</key>
-      <string>Rancho Technology RT1000B SCSI Controller</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2278,9 +2356,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>mpu401</string>
+      <string>c1541tt</string>
       <key>description</key>
-      <string>Roland MPU-401 I/O Box</string>
+      <string>Rossmöller TurboTrans</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2290,21 +2368,15 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>sd2iec</string>
+      <key>description</key>
+      <string>SD2IEC</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>sdtandy_fdc</string>
       <key>description</key>
       <string>SDTANDY FDC</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>indigo2_4415</string>
-      <key>description</key>
-      <string>SGI Indigo2 (R4400, 150MHz)</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>indy_4610</string>
-      <key>description</key>
-      <string>SGI Indy (R4600, 100MHz)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2446,6 +2518,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>cdu76s</string>
+      <key>description</key>
+      <string>Sony CDU-76S CD-ROM Drive</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>cdu415</string>
       <key>description</key>
       <string>Sony CDU415 CD-R</string>
@@ -2473,12 +2551,6 @@
       <string>spectred_kbd</string>
       <key>description</key>
       <string>Spectrum ED Keyboard</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_prose4001</string>
-      <key>description</key>
-      <string>Speech Plus Prose 4001 (IBM PC Mode)</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2530,6 +2602,18 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>gime_ntsc</string>
+      <key>description</key>
+      <string>TCC1014 (VC2645QC) GIME (NTSC)</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>gime_pal</string>
+      <key>description</key>
+      <string>TCC1014 (VC2645QC) GIME (PAL)</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>a2tk10</string>
       <key>description</key>
       <string>TK-10 Apple II Keyboard</string>
@@ -2551,12 +2635,6 @@
       <string>chessmachine</string>
       <key>description</key>
       <string>Tasc ChessMachine</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>isa_finalchs</string>
-      <key>description</key>
-      <string>The Final ChessCard</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2596,12 +2674,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>ubpnic</string>
-      <key>description</key>
-      <string>Ungermann-Bass Personal NIC</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>bbc_udm</string>
       <key>description</key>
       <string>United Disk Memories DDFS FDC</string>
@@ -2638,9 +2710,15 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>lba_enhancer</string>
+      <string>vic1525</string>
       <key>description</key>
-      <string>VS Systems LBA Enhancer BIOS 1995</string>
+      <string>VIC-1525 Graphic Printer</string>
+    </dict>
+    <dict>
+      <key>value</key>
+      <string>c1541pd</string>
+      <key>description</key>
+      <string>VTS Data Professional-DOS</string>
     </dict>
     <dict>
       <key>value</key>
@@ -2680,6 +2758,12 @@
     </dict>
     <dict>
       <key>value</key>
+      <string>votrsc01</string>
+      <key>description</key>
+      <string>Votrax SC-01</string>
+    </dict>
+    <dict>
+      <key>value</key>
       <string>votrsc01a</string>
       <key>description</key>
       <string>Votrax SC-01-A</string>
@@ -2716,18 +2800,6 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>wd90c90_jk</string>
-      <key>description</key>
-      <string>Western Digital WD90C90-JK Graphics Card</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>wdxt_gen</string>
-      <key>description</key>
-      <string>Western Digital WDXT-GEN (Amstrad PC1512/1640)</string>
-    </dict>
-    <dict>
-      <key>value</key>
       <string>technica</string>
       <key>description</key>
       <string>Westfalia Technica Disk Drive</string>
@@ -2740,15 +2812,9 @@
     </dict>
     <dict>
       <key>value</key>
-      <string>wyse700</string>
+      <string>s1410</string>
       <key>description</key>
-      <string>Wyse 700</string>
-    </dict>
-    <dict>
-      <key>value</key>
-      <string>xtide</string>
-      <key>description</key>
-      <string>XT-IDE Fixed Drive Adapter</string>
+      <string>Xebec S1410 5.25 Inch Winchester Disk Controller</string>
     </dict>
     <dict>
       <key>value</key>
