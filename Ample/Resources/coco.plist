@@ -31,7 +31,7 @@
             <key>description</key>
             <string>4K</string>
             <key>value</key>
-            <string>4K</string>
+            <string>4k</string>
             <key>default</key>
             <false/>
           </dict>
@@ -41,7 +41,7 @@
             <key>description</key>
             <string>16K</string>
             <key>value</key>
-            <string>16K</string>
+            <string>16k</string>
             <key>default</key>
             <false/>
           </dict>
@@ -51,7 +51,7 @@
             <key>description</key>
             <string>32K</string>
             <key>value</key>
-            <string>32K</string>
+            <string>32k</string>
             <key>default</key>
             <false/>
           </dict>
@@ -61,7 +61,7 @@
             <key>description</key>
             <string>64K</string>
             <key>value</key>
-            <string>64K</string>
+            <string>64k</string>
             <key>default</key>
             <true/>
           </dict>

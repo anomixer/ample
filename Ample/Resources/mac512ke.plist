@@ -29,7 +29,7 @@
             <key>description</key>
             <string>512K</string>
             <key>value</key>
-            <string>512K</string>
+            <string>512k</string>
             <key>default</key>
             <true/>
           </dict>

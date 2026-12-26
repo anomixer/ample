@@ -598,7 +598,7 @@ def make_ram_290(machine):
 		{
 			"intValue": ram_to_int(x.get("name")),
 			"description": x.get("name").upper(),
-			"value": x.get("name").upper(),
+			"value": x.get("name"),
 			"default": x.get("default") == "yes"
 		}
 		for x in machine.findall("./slot[@name='ram']/slotoption")

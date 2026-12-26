@@ -29,7 +29,7 @@
             <key>description</key>
             <string>4M</string>
             <key>value</key>
-            <string>4M</string>
+            <string>4m</string>
             <key>default</key>
             <true/>
           </dict>
@@ -39,7 +39,7 @@
             <key>description</key>
             <string>6M</string>
             <key>value</key>
-            <string>6M</string>
+            <string>6m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -49,7 +49,7 @@
             <key>description</key>
             <string>8M</string>
             <key>value</key>
-            <string>8M</string>
+            <string>8m</string>
             <key>default</key>
             <false/>
           </dict>

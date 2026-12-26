@@ -29,7 +29,7 @@
             <key>description</key>
             <string>1M</string>
             <key>value</key>
-            <string>1M</string>
+            <string>1m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -39,7 +39,7 @@
             <key>description</key>
             <string>2M</string>
             <key>value</key>
-            <string>2M</string>
+            <string>2m</string>
             <key>default</key>
             <true/>
           </dict>
@@ -49,7 +49,7 @@
             <key>description</key>
             <string>4M</string>
             <key>value</key>
-            <string>4M</string>
+            <string>4m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -59,7 +59,7 @@
             <key>description</key>
             <string>5M</string>
             <key>value</key>
-            <string>5M</string>
+            <string>5m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -69,7 +69,7 @@
             <key>description</key>
             <string>8M</string>
             <key>value</key>
-            <string>8M</string>
+            <string>8m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -79,7 +79,7 @@
             <key>description</key>
             <string>16M</string>
             <key>value</key>
-            <string>16M</string>
+            <string>16m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -89,7 +89,7 @@
             <key>description</key>
             <string>17M</string>
             <key>value</key>
-            <string>17M</string>
+            <string>17m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -99,7 +99,7 @@
             <key>description</key>
             <string>20M</string>
             <key>value</key>
-            <string>20M</string>
+            <string>20m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -109,7 +109,7 @@
             <key>description</key>
             <string>32M</string>
             <key>value</key>
-            <string>32M</string>
+            <string>32m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -119,7 +119,7 @@
             <key>description</key>
             <string>64M</string>
             <key>value</key>
-            <string>64M</string>
+            <string>64m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -129,7 +129,7 @@
             <key>description</key>
             <string>65M</string>
             <key>value</key>
-            <string>65M</string>
+            <string>65m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -139,7 +139,7 @@
             <key>description</key>
             <string>68M</string>
             <key>value</key>
-            <string>68M</string>
+            <string>68m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -149,7 +149,7 @@
             <key>description</key>
             <string>80M</string>
             <key>value</key>
-            <string>80M</string>
+            <string>80m</string>
             <key>default</key>
             <false/>
           </dict>
@@ -159,7 +159,7 @@
             <key>description</key>
             <string>128M</string>
             <key>value</key>
-            <string>128M</string>
+            <string>128m</string>
             <key>default</key>
             <false/>
           </dict>

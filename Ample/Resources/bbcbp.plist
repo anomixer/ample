@@ -33,7 +33,7 @@
             <key>description</key>
             <string>64K</string>
             <key>value</key>
-            <string>64K</string>
+            <string>64k</string>
             <key>default</key>
             <true/>
           </dict>

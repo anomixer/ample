@@ -31,7 +31,7 @@
             <key>description</key>
             <string>128K</string>
             <key>value</key>
-            <string>128K</string>
+            <string>128k</string>
             <key>default</key>
             <true/>
           </dict>
